@@ -74,7 +74,6 @@ def check_in(data: CheckInData):
 
     return {"received": True}
 
-
 # Device checkup and alert (internal)
 async def inactive_check():
     devices = dbmanager.query_dev(
